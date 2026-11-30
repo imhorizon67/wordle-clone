@@ -1,0 +1,13 @@
+// Pool of possible solution words (all 5 letters, uppercase).
+export const WORDS = [
+  "APPLE","BRAVE","CHAIR","DANCE","EAGLE","FLAME","GRAPE","HOUSE","IMAGE","JOKER",
+  "KNIFE","LEMON","MANGO","NIGHT","OCEAN","PIANO","QUEEN","RIVER","STONE","TIGER",
+  "UNION","VOICE","WATER","YOUTH","ZEBRA","BEACH","CLOUD","DREAM","EARTH","FIELD",
+  "GHOST","HEART","IRONY","JELLY","LIGHT","MUSIC","NURSE","ORBIT","PLANT","QUIET",
+  "ROBOT","SMILE","TRAIN","ULTRA","VIVID","WORLD","XENON","YEAST","ZESTY","ALARM",
+  "BLOOM","CRANE","DRIVE","EMBER","FROST","GLOBE","HAPPY","INDEX","JUICE","KARMA",
+  "LASER","MAPLE","NOBLE","OLIVE","PEARL","QUILT","RADIO","SHARP","TOWER","UNITY",
+  "VALID","WHEAT","YIELD","ANGEL","BRICK","CANDY","DOUBT","ENTRY","FAIRY","GRACE"
+];
+
+export const pickWord = () => WORDS[Math.floor(Math.random() * WORDS.length)];
